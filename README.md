@@ -1,6 +1,10 @@
 # HireShield AI — Recruitment Threat Intelligence
 
-A multi-modal recruitment threat intelligence and corporate forensics engine designed to help job seekers detect fraudulent offers, fake HR calls, and employment scams.
+A multi-modal recruitment threat intelligence and corporate forensics engine designed to help job seekers detect fraudulent offers, fake HR calls, and employment scams (message analysis, offer-letter/image upload, HR call checks, and company CIN verification).
+
+**Live Demo:** [ai-dteect.vercel.app](https://ai-dteect.vercel.app)
+
+![HireShield AI Live Preview](./docs/preview.png)
 
 ## Architecture & Key Capabilities
 
